@@ -11,3 +11,5 @@ Linux kernel version **4.19.71**
 **WiFi** and **Bluetooth** are _both_ enabled on the RaspberryPi in order to connect with OpenHAB 'things'.
 
 **SSH** is enabled, with _no root password_ as default.
+
+**Java Runtime Environment is a dependency of OpenHAB2 and is provided by OpenJDK 8. A [patch] to icedtea7-native(https://www.mail-archive.com/openembedded-devel@lists.openembedded.org/msg64743.html) had to be applied in order to support OpenJDK8.
