@@ -12,4 +12,4 @@ Linux kernel version **4.19.71**
 
 **SSH** is enabled, with _no root password_ as default.
 
-**Java Runtime Environment** is a dependency of OpenHAB2 and is provided by OpenJDK 8. A [patch](https://www.mail-archive.com/openembedded-devel@lists.openembedded.org/msg64743.html) to icedtea7-native had to be applied in order to support OpenJDK8.
+**Java Runtime Environment 8** is a dependency of OpenHAB2 and is provided by OpenJDK 8. A [patch](https://www.mail-archive.com/openembedded-devel@lists.openembedded.org/msg64743.html) to icedtea7-native had to be applied in order to support OpenJDK8.
