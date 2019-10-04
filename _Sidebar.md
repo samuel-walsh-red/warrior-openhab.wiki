@@ -1,5 +1,5 @@
-[Home](https://github.com/samuel-walsh-red/warrior-openhab/wiki/)
+# [Home](https://github.com/samuel-walsh-red/warrior-openhab/wiki/)
 
-[System Information](https://github.com/samuel-walsh-red/warrior-openhab/wiki/System-Information)
+# [System Information](https://github.com/samuel-walsh-red/warrior-openhab/wiki/System-Information)
 
-[Build](https://github.com/samuel-walsh-red/warrior-openhab/wiki/Build)
+# [Build](https://github.com/samuel-walsh-red/warrior-openhab/wiki/Build)
