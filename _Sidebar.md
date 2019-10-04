@@ -1,3 +1,5 @@
+***
+
 [Home](https://github.com/samuel-walsh-red/warrior-openhab/wiki/)
 
 ***
