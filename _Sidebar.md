@@ -3,3 +3,4 @@
 # [System Information](https://github.com/samuel-walsh-red/warrior-openhab/wiki/System-Information)
 
 # [Build](https://github.com/samuel-walsh-red/warrior-openhab/wiki/Build)
+## [Deploy](https://github.com/samuel-walsh-red/warrior-openhab/wiki/Deploy)
