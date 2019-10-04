@@ -1,3 +1,3 @@
 [Home](https://github.com/samuel-walsh-red/warrior-openhab/wiki/)
-[System Information](https://github.com/samuel-walsh-red/warrior-openhab/wiki/SystemInfo)
+[System Information](https://github.com/samuel-walsh-red/warrior-openhab/wiki/System-Information)
 [Build](https://github.com/samuel-walsh-red/warrior-openhab/wiki/Build)
