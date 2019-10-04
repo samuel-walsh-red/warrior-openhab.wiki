@@ -5,7 +5,7 @@ At the moment, only Bluetooth and WiFi are supported. Ideally Zigbee and possibl
 
 ***
 
-> Spotted a mistake? Have suggestions for improvement? Want to contribute?
+_Spotted a mistake? Have suggestions for improvement? Want to contribute?_
 
-> Drop me an email!
-> samuel.walsh@redembedded.com
+_Drop me an email!_
+_samuel.walsh@redembedded.com_
