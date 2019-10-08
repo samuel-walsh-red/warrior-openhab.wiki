@@ -34,7 +34,7 @@ All of the necessary layers for WiFi are included with the build. To connect to 
 
 `ifconfig wlan0 up`
 
-3. If all was done correctly the WiFi card will power back on and the **wpa_supplicant.conf** file containing the WiFi network details will be read before connecting to the network.
+3. If all was done correctly the WiFi card will reboot and the **wpa_supplicant.conf** file containing the WiFi network details will be read before connecting to the network.
 
 You can check to see if you are connected to the network by typing the command
 
