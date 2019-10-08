@@ -30,9 +30,9 @@ All of the necessary layers for WiFi are included with the build. To connect to 
 
 2. You then need to reboot the WiFi card by entering the following two commands:
 
-`ifconfig wlan0 down`
+`ifdown wlan0`
 
-`ifconfig wlan0 up`
+`ifup wlan0`
 
 3. If all was done correctly the WiFi card will reboot and the **wpa_supplicant.conf** file containing the WiFi network details will be read before connecting to the network.
 
